@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  font-family: 'Vazirmatn', sans-serif;
+}
+@theme {
+  --color-accent: #5a189a;
+}
+@keyframes fadeIn {
+  0% { opacity: 0; transform: scale(0.9); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.glass-card{
+background: rgba(255, 255, 255, 0);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(8.4px);
+-webkit-backdrop-filter: blur(8.4px);
+border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* اسکرول بار */
+* {
+  scrollbar-width: thin; 
+  scrollbar-color: #a855f7 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px; 
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 8px;
+}
+
+*::-webkit-scrollbar-button {
+  display: none;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #c084fc, #9333ea);
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #a855f7, #7e22ce);
+}
+
